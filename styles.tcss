@@ -1,0 +1,103 @@
+Screen {
+    layout: grid;
+    grid-size: 2 2;
+    grid-columns: 1fr 1fr;
+    grid-rows: 1fr auto;
+}
+
+#now-playing-panel {
+    border: solid $secondary;
+    height: 100%;
+    padding: 0 2;
+}
+
+#track-title {
+    text-style: bold;
+    color: $text;
+}
+
+#state-label {
+    margin-top: 1;
+}
+
+#time-row {
+    layout: horizontal;
+    height: auto;
+}
+
+#time-current {
+    width: auto;
+    margin-right: 1;
+}
+
+#time-total {
+    width: auto;
+    margin-left: 1;
+}
+
+#progress-bar {
+    width: 1fr;
+}
+
+ProgressBar Bar {
+    width: 1fr;
+}
+
+ProgressBar PercentageStatus {
+    display: none;
+}
+
+#volume-display {
+    color: $text;
+}
+
+#pitch-indicators {
+    layout: horizontal;
+    height: auto;
+    margin-top: 1;
+    align-horizontal: center;
+}
+
+.pitch-ind {
+    width: 3;
+    text-align: center;
+    color: $text-muted;
+}
+
+.pitch-ind.-ready {
+    color: $success;
+    text-style: bold;
+}
+
+.pitch-ind.-missing {
+    color: $text-disabled;
+}
+
+.pitch-ind.-active {
+    color: $warning;
+    text-style: bold reverse;
+}
+
+#lyrics-panel {
+    border: solid $success;
+    height: 100%;
+}
+
+#lyrics-header {
+    padding: 0 1;
+    color: $text-muted;
+    text-style: bold;
+}
+
+#lyrics-text {
+    padding: 1 2;
+    color: $text;
+}
+
+#shortcuts-help {
+    column-span: 2;
+    background: $surface-darken-1;
+    color: $text-muted;
+    padding: 0 2;
+    text-align: center;
+}
