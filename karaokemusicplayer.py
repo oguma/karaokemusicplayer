@@ -77,6 +77,10 @@ def load_lyrics(audio_path: Path) -> str:
     txt_path = audio_path.with_suffix(".txt")
     if txt_path.is_file():
         return txt_path.read_text(encoding="utf-8")
+    # Fallback: pick any .txt file in the same directory
+    for f in sorted(audio_path.parent.iterdir()):
+        if f.is_file() and f.suffix.lower() == ".txt":
+            return f.read_text(encoding="utf-8")
     return ""
 
 
